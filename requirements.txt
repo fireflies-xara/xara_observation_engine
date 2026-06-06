@@ -1,0 +1,13 @@
+numpy
+opencv-python
+ultralytics
+supervision
+pyrealsense2
+torch
+torchvision
+onnx
+onnxruntime
+shapely
+fastapi
+uvicorn
+pydantic
